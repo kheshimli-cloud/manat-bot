@@ -1,0 +1,16 @@
+services:
+  bot:
+    build: .
+    image: manat-bot:latest
+    container_name: manat-bot
+    # Token və digər ayarlar bu fayldan gəlir (Git-ə düşmür)
+    env_file: .env
+    # Konteyner çöksə və ya VM restart olsa, Docker onu özü yenidən başladır
+    restart: unless-stopped
+    # Logların diski doldurmaması üçün limit
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    # Port açmırıq: bot Telegram-a özü qoşulur (polling)
