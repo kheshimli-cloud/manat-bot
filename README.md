@@ -150,10 +150,9 @@ pytest -v
 
 | Ad | Nə edib |
 |----|---------|
-| *Ad Soyad* | *məsələn: bot kodu, CBAR inteqrasiyası* |
-| *Ad Soyad* | *məsələn: Dockerfile, docker-compose, VM quraşdırması* |
-| *Ad Soyad* | *məsələn: CI/CD, testlər, README, diaqram* |
-
+| Həşimli Kənan | Bot kodu (Python), Mərkəzi Bank inteqrasiyası, Ubuntu VM və Docker quraşdırması, serverdə işə salma |
+| Mustafazadə Cəmil | Dockerfile, docker-compose, .dockerignore, CI/CD (GitHub Actions), skriptlər |
+| Osmanov Ramil | README, quraşdırma təlimatı, arxitektura diaqramı, testlər |
 ---
 
 ## 🧗 Çətinliklər və həllər
