@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 640" font-family="DejaVu Sans, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1210" height="640" fill="#ffffff"/>
+  <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="bold" fill="#0f172a">Manat Bot — Arxitektura</text>
+
+  <!-- Developer + GitHub -->
+  <rect x="40" y="90" width="200" height="80" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="140" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e1b4b">Developer</text>
+  <text x="140" y="150" text-anchor="middle" font-size="14" fill="#3730a3">GitHub Desktop</text>
+
+  <rect x="40" y="250" width="200" height="110" rx="12" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+  <text x="140" y="285" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">GitHub</text>
+  <text x="140" y="310" text-anchor="middle" font-size="14" fill="#334155">repo (kod)</text>
+  <text x="140" y="335" text-anchor="middle" font-size="14" fill="#334155">Actions: test + build</text>
+
+  <line x1="140" y1="170" x2="140" y2="248" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="150" y="215" font-size="13" fill="#334155">git push</text>
+
+  <!-- VM -->
+  <rect x="330" y="80" width="480" height="430" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="570" y="112" text-anchor="middle" font-size="19" font-weight="bold" fill="#9a3412">Ubuntu VM</text>
+
+  <rect x="360" y="135" width="420" height="60" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="570" y="160" text-anchor="middle" font-size="15" font-weight="bold" fill="#7c2d12">systemd → Docker Engine (enabled)</text>
+  <text x="570" y="182" text-anchor="middle" font-size="13" fill="#7c2d12">VM açılanda Docker özü başlayır</text>
+
+  <rect x="360" y="215" width="420" height="225" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="570" y="245" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e3a8a">Konteyner: manat-bot</text>
+  <text x="570" y="268" text-anchor="middle" font-size="13" fill="#1e40af">python:3.12-slim · restart: unless-stopped</text>
+
+  <rect x="385" y="285" width="175" height="62" rx="8" fill="#ffffff" stroke="#2563eb"/>
+  <text x="472" y="312" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Telegram handler</text>
+  <text x="472" y="332" text-anchor="middle" font-size="12" fill="#1e40af">/rates /convert /change</text>
+
+  <rect x="580" y="285" width="175" height="62" rx="8" fill="#ffffff" stroke="#2563eb"/>
+  <text x="667" y="312" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">JobQueue</text>
+  <text x="667" y="332" text-anchor="middle" font-size="12" fill="#1e40af">hər gün 09:00</text>
+
+  <rect x="385" y="362" width="370" height="58" rx="8" fill="#ffffff" stroke="#2563eb"/>
+  <text x="570" y="387" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">cbar.py — XML oxu, keş, çevir</text>
+  <text x="570" y="406" text-anchor="middle" font-size="12" fill="#1e40af">.env: BOT_TOKEN, ALLOWED_USER_IDS</text>
+
+  <text x="570" y="475" text-anchor="middle" font-size="13" fill="#9a3412">Açıq port yoxdur — yalnız çıxan HTTPS (443)</text>
+
+  <!-- git clone arrow -->
+  <path d="M240,305 L355,305" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <text x="250" y="292" font-size="12" fill="#334155">git clone</text>
+  <text x="250" y="325" font-size="12" fill="#334155">compose up</text>
+
+  <!-- External APIs -->
+  <rect x="900" y="110" width="260" height="90" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="1030" y="145" text-anchor="middle" font-size="17" font-weight="bold" fill="#14532d">Telegram Bot API</text>
+  <text x="1030" y="170" text-anchor="middle" font-size="13" fill="#166534">api.telegram.org (HTTPS)</text>
+
+  <rect x="900" y="330" width="260" height="90" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <text x="1030" y="365" text-anchor="middle" font-size="17" font-weight="bold" fill="#713f12">Mərkəzi Bank (CBAR)</text>
+  <text x="1030" y="390" text-anchor="middle" font-size="13" fill="#854d0e">cbar.az/currencies/*.xml</text>
+
+  <path d="M780,305 C840,305 850,170 898,160" stroke="#16a34a" stroke-width="2" fill="none" marker-end="url(#a)" marker-start="url(#a)"/>
+  <text x="815" y="225" font-size="13" fill="#166534">polling</text>
+  <path d="M780,390 L898,380" stroke="#ca8a04" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <text x="828" y="372" font-size="13" fill="#854d0e">GET XML</text>
+
+  <!-- User -->
+  <rect x="900" y="510" width="260" height="90" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+  <text x="1030" y="545" text-anchor="middle" font-size="17" font-weight="bold" fill="#831843">İstifadəçi (telefon)</text>
+  <text x="1030" y="570" text-anchor="middle" font-size="13" fill="#9d174d">yalnız icazəli ID-lər</text>
+  <path d="M1160,555 L1185,555 L1185,155 L1164,155" stroke="#db2777" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M1162,160 L1180,160" stroke="none"/>
+  <text x="1030" y="490" text-anchor="middle" font-size="13" fill="#9d174d">mesaj / cavab (Telegram app)</text>
+</svg>
