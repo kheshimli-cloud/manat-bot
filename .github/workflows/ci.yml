@@ -1,0 +1,41 @@
+# CI/CD: hər push-da testləri işə salır və Docker image-in qurulduğunu yoxlayır.
+# Deploy hissəsi isteğe bağlıdır (QURASDIRMA.md, 7-ci addım).
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kitabxanaları qur
+        run: pip install -r requirements.txt pytest
+
+      - name: Testləri işə sal
+        run: pytest -v
+
+      - name: Docker image-i qur
+        run: docker build -t manat-bot:test .
+
+  deploy:
+    # Yalnız main-ə push olanda və DEPLOY_ENABLED=true dəyişəni təyin ediləndə işləyir
+    needs: test
+    if: github.event_name == 'push' && vars.DEPLOY_ENABLED == 'true'
+    # VM-də quraşdırılmış self-hosted runner bu işi götürür
+    runs-on: self-hosted
+    steps:
+      - name: VM-də yeni versiyanı işə sal
+        run: |
+          cd ~/manat-bot
+          git pull
+          docker compose up -d --build
+          docker image prune -f
