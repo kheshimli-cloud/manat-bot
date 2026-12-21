@@ -1,0 +1,15 @@
+# Gizli məlumatlar — Git-ə düşməməlidir!
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Redaktor və sistem faylları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
