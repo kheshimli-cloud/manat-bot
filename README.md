@@ -7,7 +7,7 @@ valyuta çevirən və məzənnə kəskin dəyişəndə xəbərdarlıq edən bot.
 isə kalkulyator götürmək. Bot bunu avtomatik edir: səhər məzənnələr özü gəlir,
 `/convert 100 USD` yazanda isə nəticə dərhal hesablanır.
 
-**Bot:** `@BOT_ADINIZ_bot` ← *öz botunuzun adını yazın*
+**Bot:** `@manat_kheshimli_bot` 
 
 ---
 
