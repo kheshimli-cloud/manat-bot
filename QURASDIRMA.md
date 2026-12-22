@@ -1,6 +1,5 @@
 # 📘 Addım-addım quraşdırma (sıfırdan)
 
-Bu təlimat heç nə bilməyən birinin də botu işə sala bilməsi üçün yazılıb. Addımları ardıcıl edin.
 
 ---
 
@@ -11,7 +10,7 @@ Bu təlimat heç nə bilməyən birinin də botu işə sala bilməsi üçün yaz
 3. Botun adını yazın, məsələn: `Manat Bot`
 4. İstifadəçi adını yazın, sonu `bot` ilə bitməlidir, məsələn: `manat_qrup3_bot`
 5. BotFather sizə **token** verəcək, bu cür: `7123456789:AAH...xyz`
-   👉 **Bunu heç kimə göstərməyin və Git-ə yazmayın!** Kənarda (məsələn, Notepad-də) saxlayın.
+
 6. (İstəyə bağlı) Əmrlər menyusu üçün BotFather-ə `/setcommands` yazın, botunuzu seçin və bunu göndərin:
    ```
    rates - Bugünkü məzənnələr
@@ -95,8 +94,6 @@ nano .env
 - `BOT_TOKEN=` sətrinə BotFather-dən aldığınız tokeni yazın
 - `ALLOWED_USER_IDS=` hələlik boş qalsın, ID-ni növbəti addımda öyrənəcəyik
 
-Saxlamaq üçün: `Ctrl+O`, `Enter`, çıxmaq üçün: `Ctrl+X`
-
 ---
 
 ## 6-cı addım: Botu işə salmaq 🚀
@@ -141,7 +138,7 @@ docker ps
 
 ## 7-ci addım (bonus): CI/CD
 
-**CI artıq işləyir:** hər push-dan sonra GitHub → **Actions** tabında testləri görəcəksiniz (✅ yaşıl).
+.
 
 **CD (avtomatik deploy) üçün self-hosted runner:**
 1. GitHub-da repo → **Settings → Actions → Runners → New self-hosted runner → Linux**
